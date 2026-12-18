@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.bg-sunbeam {
+  background-color: #0d3b66;
+}
+
+.text-sunbeam {
+  color: #0d3b66;
+}
+
+.btn-sunbeam {
+  background-color: #0d3b66;
+  color: #fff;
+  border: none;
+}
+
+.btn-sunbeam:hover {
+  background-color: #082542;
+  color: #fff;
+}
+
+.card {
+  border-radius: 8px;
+}
+
+.navbar{
+    background: #12385c;
+    padding: 12px 0;
+}
+
+.navbar h2{
+    color: #fff;
+    font-size: 24px;
+    margin: 0;
+}
+
+.navbar p{
+    color: #fff;
+    font-size: 14px;
+    margin: 0;
+}
+
+.navbar .nav-link{
+    color: #fff;
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+.drawer-body {
+    display: flex;
+    justify-content: left;
+    align-items: left;
+    padding-left: 750px;
+}
